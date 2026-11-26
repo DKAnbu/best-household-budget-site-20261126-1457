@@ -1,0 +1,22 @@
+[
+  {
+    "file": "1-dashboard.png",
+    "view": "Ringkasan Finansial & Diagram Alokasi Bulanan (Desktop)",
+    "viewport": { "width": 1280, "height": 800 }
+  },
+  {
+    "file": "2-budget.png",
+    "view": "Detail Pagu Anggaran vs Realisasi Per Kategori (Desktop)",
+    "viewport": { "width": 1280, "height": 800 }
+  },
+  {
+    "file": "3-calculator.png",
+    "view": "Kalkulator Alokasi Finansial 50/30/20 Interaktif (Desktop)",
+    "viewport": { "width": 1280, "height": 800 }
+  },
+  {
+    "file": "4-mobile.png",
+    "view": "Tampilan Responsif Mobile Smartphone (Phone Viewport)",
+    "viewport": { "width": 390, "height": 844 }
+  }
+]
